@@ -18,14 +18,14 @@ export default {
     BaseContainer,
     TheCounter
   },
-  computed: {
-    counter() {
-      return this.$store.state.counter;
-    }
-  },
   methods: {
     addOne() {
-      this.$store.commit("increment");
+      // this.$store.commit("increment", {value: 10});
+
+      this.$store.commit({
+        type: 'increment',
+        value: 10
+      });
     }
   }
 };
