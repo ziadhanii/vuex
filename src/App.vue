@@ -22,7 +22,7 @@ export default {
     addOne() {
       // this.$store.commit("increment", {value: 10});
 
-      this.$store.commit({
+      this.$store.dispatch({
         type: 'increment',
         value: 10
       });

@@ -13,6 +13,13 @@ const store = createStore({
     increment(state, payload) {
       state.counter = state.counter + payload.value;
     }
+  },
+  actions: {
+    increment(context, payload) {
+      setTimeout(() => {
+        context.commit('increment', payload);
+      }, 2400);
+    }
   }
 });
 
