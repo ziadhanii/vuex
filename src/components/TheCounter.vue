@@ -2,8 +2,9 @@
   <h3>{{ counter }}</h3>
 </template>
 
-<script>
 
+
+<script>
 export default {
   computed: {
     counter() {

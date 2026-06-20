@@ -25,7 +25,7 @@ export default {
   },
   methods: {
     addOne() {
-      return this.$store.state.counter++;
+      this.$store.commit("increment");
     }
   }
 };
