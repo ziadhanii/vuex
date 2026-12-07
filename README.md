@@ -1,38 +1,51 @@
-# vuex
+# Vuex Counter App
 
-This template should help get you started developing with Vue 3 in Vite.
+A minimal Vue 3 + Vuex 4 counter application demonstrating centralized state management with Vuex state, mutations, and asynchronous actions (dispatched with a delayed commit), bundled with Vite.
 
-## Recommended IDE Setup
+## Technologies Used
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Vue 3** (`^3.5.38`) — Component-based UI framework
+- **Vuex 4** (`^4.0.2`) — Centralized state management (`state`, `mutations`, `actions`)
+- **Vite** (`^8.0.16`) & **@vitejs/plugin-vue** — Development server and production bundler
+- **vite-plugin-vue-devtools** — Vue DevTools integration for Vite
+- **JavaScript (ES Modules)**, HTML5, and CSS3
 
-## Recommended Browser Setup
+## Project Structure
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
+```text
+├── index.html
+├── jsconfig.json
+├── package.json
+├── vite.config.js
+└── src/
+    ├── main.js                      # App entry point & Vuex store definition
+    ├── App.vue                      # Root component dispatching store actions
+    ├── assets/                      # Stylesheets and static SVG assets
+    └── components/
+        ├── BaseContainer.vue        # Reusable layout card container
+        ├── TheCounter.vue           # Displays the current counter from Vuex state
+        └── ChangeCounter.vue        # Counter button component
 ```
 
-### Compile and Hot-Reload for Development
+## Getting Started
 
-```sh
-npm run dev
-```
+**Prerequisites:** Node.js `^22.18.0` or `>=24.12.0`
 
-### Compile and Minify for Production
+1. Install dependencies:
 
-```sh
-npm run build
-```
+   ```sh
+   npm install
+   ```
+
+2. Start the development server with hot-reload:
+
+   ```sh
+   npm run dev
+   ```
+
+3. Build for production (or preview the production build):
+
+   ```sh
+   npm run build
+   npm run preview
+   ```
